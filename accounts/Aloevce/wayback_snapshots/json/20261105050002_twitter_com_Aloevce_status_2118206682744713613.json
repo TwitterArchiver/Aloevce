@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2118206682744713613",
+    "created_at": "2026-11-05T05:00:02.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T06:00:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118206682744713613"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wshen6416/stat…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/wshen6416/status/2118034393164140657",
+          "start": 6,
+          "url": "https://t.co/pQpWTIrAxz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118206682744713613",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118034393164140657",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我是左边的 https://t.co/pQpWTIrAxz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2118034386759360512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTFDYzaoAAdMfG.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2118206682744713613",
+        "created_at": "2026-11-05T05:00:02.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T06:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118206682744713613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wshen6416/stat…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/wshen6416/status/2118034393164140657",
+              "start": 6,
+              "url": "https://t.co/pQpWTIrAxz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118206682744713613",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118034393164140657",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我是左边的 https://t.co/pQpWTIrAxz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118034386759360512"
+          ]
+        },
+        "author_id": "1907754315596595200",
+        "conversation_id": "2118034393164140657",
+        "created_at": "2026-11-04T17:35:25.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:35:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118034393164140657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9dvoGn8Zv4",
+              "end": 23,
+              "expanded_url": "https://x.com/wshen6416/status/2118034393164140657/photo/1",
+              "media_key": "3_2118034386759360512",
+              "start": 0,
+              "url": "https://t.co/9dvoGn8Zv4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118034393164140657",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118034386759360512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 32938,
+          "like_count": 638,
+          "quote_count": 6,
+          "reply_count": 19,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/9dvoGn8Zv4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2118206682744713613",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17816,
+          "following_count": 1919,
+          "like_count": 55680,
+          "listed_count": 19,
+          "media_count": 7208,
+          "tweet_count": 24983
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-03T11:18:53.000Z",
+        "description": "籍贯:陕西省富平县\n地址:北京市西城区西华门大街28号\n身份证:110101195306153019\n血型:AB型\n看不惯我的粉蛆随时来北京市西城区西华门大街28号找我🤣",
+        "id": "1907754315596595200",
+        "is_identity_verified": false,
+        "location": "北京市西城区西华门大街28号",
+        "most_recent_tweet_id": "2118034644344144337",
+        "name": "2块钱人参享受者",
+        "pinned_tweet_id": "2115441391526728055",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907754315596595200/1769968992",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071963253480075264/ALr94Z0Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 284,
+          "following_count": 247,
+          "like_count": 43163,
+          "listed_count": 1,
+          "media_count": 2115,
+          "tweet_count": 3037
+        },
+        "url": "",
+        "username": "wshen6416",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

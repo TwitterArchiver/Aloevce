@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2122452596204126212",
+    "created_at": "2026-11-17T01:14:26.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T02:14:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122498563230118399"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1781745564738281472",
+          "start": 0,
+          "username": "Stolly21_TG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122498563230118399",
+    "in_reply_to_user_id": "1781745564738281472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122452596204126212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stolly21_TG 宝宝我想收🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122452535336484864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXR3Ve1bwAAma-K.jpg",
+        "width": 3072
+      },
+      {
+        "duration_ms": 12352,
+        "height": 720,
+        "media_key": "13_2122452565074059264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122452565074059264/img/LRBn4GYulLg9PGie.jpg",
+        "public_metrics": {
+          "view_count": 1605
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122452565074059264/vid/avc1/480x270/pAz5v9bKRQIa36Nq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122452565074059264/vid/avc1/640x360/wZKAqiNdaLXI2TIF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122452565074059264/vid/avc1/1280x720/Kgd5K4gAw50iv8bh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122452565074059264/pl/cg2XQVbC1t8UCtPJ.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2122452596204126212",
+        "created_at": "2026-11-17T01:14:26.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T02:14:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122498563230118399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1781745564738281472",
+              "start": 0,
+              "username": "Stolly21_TG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122498563230118399",
+        "in_reply_to_user_id": "1781745564738281472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122452596204126212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stolly21_TG 宝宝我想收🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122452535336484864",
+            "13_2122452565074059264"
+          ]
+        },
+        "author_id": "1781745564738281472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122452596204126212",
+        "created_at": "2026-11-16T22:11:46.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T23:11:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122452596204126212"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AT0WCxkR7o",
+              "end": 60,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2122452596204126212/video/1",
+              "media_key": "3_2122452535336484864",
+              "start": 37,
+              "url": "https://t.co/AT0WCxkR7o"
+            },
+            {
+              "display_url": "pic.x.com/AT0WCxkR7o",
+              "end": 60,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2122452596204126212/video/2",
+              "media_key": "13_2122452565074059264",
+              "start": 37,
+              "url": "https://t.co/AT0WCxkR7o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122452596204126212",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122452535336484864"
+          },
+          {
+            "media_key": "13_2122452565074059264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3696,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我玩不来叶子真想便宜出了。还有烟具烟纸滤嘴们。。有人需要吗还剩9.73g https://t.co/AT0WCxkR7o"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2122498563230118399",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17775,
+          "following_count": 1915,
+          "like_count": 55685,
+          "listed_count": 19,
+          "media_count": 7237,
+          "tweet_count": 25054
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T18:03:50.000Z",
+        "description": "防炸：@shuniutoky\n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo欢迎~查成分回fo回私信这些！有时候没及时回是上限了。。等等我´꒳` ）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "shuniutoky"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4WoUyThsz6MxO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4WoUyThsz6MxOTAx",
+                "start": 0,
+                "url": "https://t.co/cJViMvoNav"
+              }
+            ]
+          }
+        },
+        "id": "1781745564738281472",
+        "is_identity_verified": false,
+        "location": "在化学极乐世界无实体的电子枢纽ww",
+        "most_recent_tweet_id": "2122494561172021301",
+        "name": "枢纽Toky",
+        "pinned_tweet_id": "2108233279229047033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781745564738281472/1780291296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1245,
+          "following_count": 420,
+          "like_count": 2806,
+          "listed_count": 3,
+          "media_count": 180,
+          "tweet_count": 1059
+        },
+        "url": "https://t.co/cJViMvoNav",
+        "username": "Stolly21_TG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

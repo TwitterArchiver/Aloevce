@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2112822351448739943",
+    "created_at": "2026-10-21T08:24:37.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T09:24:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112822351448739943"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 23,
+          "expanded_url": "https://x.com/Aloevce/status/2110082917619929258?t=gau7PJ82QEjUCw3ZVCwy9A&s=19",
+          "start": 0,
+          "url": "https://t.co/zk6CLXDlnb"
+        },
+        {
+          "display_url": "x.com/MaruyamaKaeru/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/MaruyamaKaeru/status/2112819035503304948",
+          "start": 24,
+          "url": "https://t.co/4WU8exPRX5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112822351448739943",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112819035503304948",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/zk6CLXDlnb https://t.co/4WU8exPRX5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2112822351448739943",
+        "created_at": "2026-10-21T08:24:37.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:24:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112822351448739943"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 23,
+              "expanded_url": "https://x.com/Aloevce/status/2110082917619929258?t=gau7PJ82QEjUCw3ZVCwy9A&s=19",
+              "start": 0,
+              "url": "https://t.co/zk6CLXDlnb"
+            },
+            {
+              "display_url": "x.com/MaruyamaKaeru/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/MaruyamaKaeru/status/2112819035503304948",
+              "start": 24,
+              "url": "https://t.co/4WU8exPRX5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112822351448739943",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112819035503304948",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/zk6CLXDlnb https://t.co/4WU8exPRX5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566598771160793088",
+        "conversation_id": "2112818576688320700",
+        "created_at": "2026-10-21T08:11:27.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:11:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112819035503304948"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495662254544789506",
+              "start": 0,
+              "username": "Aloevce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112819035503304948",
+        "in_reply_to_user_id": "1495662254544789506",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112818576688320700",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aloevce 王牌你咋了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2112822351448739943",
+        "name": "不到一百斥不改名",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17841,
+          "following_count": 1913,
+          "like_count": 55694,
+          "listed_count": 20,
+          "media_count": 7172,
+          "tweet_count": 24896
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T01:27:51.000Z",
+        "description": "🐸蛙/咖啡/She/They 🏳️‍⚧️MtX/酷儿/激素服用中 🍥04年/17年HRT 🧠BPD 👁️OD 🖤神秘neet族 💛邪恶裸露账号@CaffFrog \n💍爱人@shudesu00  😺闺蜜@Tsuki_NekoY 🍁姐妹@aki_yinQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 71,
+                "username": "CaffFrog"
+              },
+              {
+                "end": 95,
+                "start": 85,
+                "username": "shudesu00"
+              },
+              {
+                "end": 112,
+                "start": 100,
+                "username": "Tsuki_NekoY"
+              },
+              {
+                "end": 125,
+                "start": 116,
+                "username": "aki_yinQ"
+              }
+            ]
+          }
+        },
+        "id": "1566598771160793088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112819035503304948",
+        "name": "wako",
+        "pinned_tweet_id": "2097047080758091986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566598771160793088/1781587517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066753837030060032/0o_5RUn4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 148,
+          "following_count": 173,
+          "like_count": 4591,
+          "listed_count": 0,
+          "media_count": 274,
+          "tweet_count": 1644
+        },
+        "url": "",
+        "username": "MaruyamaKaeru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

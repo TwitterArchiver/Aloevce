@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116558949759451136",
+        "3_2116558951940562944"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2116558955996491817",
+    "created_at": "2026-10-31T15:52:33.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T16:52:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116558955996491817"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xJ5gUUjGvO",
+          "end": 26,
+          "expanded_url": "https://x.com/Aloevce/status/2116558955996491817/photo/1",
+          "media_key": "3_2116558949759451136",
+          "start": 3,
+          "url": "https://t.co/xJ5gUUjGvO"
+        },
+        {
+          "display_url": "pic.x.com/xJ5gUUjGvO",
+          "end": 26,
+          "expanded_url": "https://x.com/Aloevce/status/2116558955996491817/photo/1",
+          "media_key": "3_2116558951940562944",
+          "start": 3,
+          "url": "https://t.co/xJ5gUUjGvO"
+        },
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/Aloevce/status/2116521884296663086",
+          "start": 27,
+          "url": "https://t.co/j43axM9xBE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116558955996491817",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116558949759451136"
+      },
+      {
+        "media_key": "3_2116558951940562944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116521884296663086",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "批批 https://t.co/xJ5gUUjGvO https://t.co/j43axM9xBE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116558949759451136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-HJpqWAAA9kwM.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2116558951940562944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-HJxyXIAAoCk2.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2116521832584990720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9lZJaWUAAH9tC.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116558949759451136",
+            "3_2116558951940562944"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2116558955996491817",
+        "created_at": "2026-10-31T15:52:33.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:52:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116558955996491817"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xJ5gUUjGvO",
+              "end": 26,
+              "expanded_url": "https://x.com/Aloevce/status/2116558955996491817/photo/1",
+              "media_key": "3_2116558949759451136",
+              "start": 3,
+              "url": "https://t.co/xJ5gUUjGvO"
+            },
+            {
+              "display_url": "pic.x.com/xJ5gUUjGvO",
+              "end": 26,
+              "expanded_url": "https://x.com/Aloevce/status/2116558955996491817/photo/1",
+              "media_key": "3_2116558951940562944",
+              "start": 3,
+              "url": "https://t.co/xJ5gUUjGvO"
+            },
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/Aloevce/status/2116521884296663086",
+              "start": 27,
+              "url": "https://t.co/j43axM9xBE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116558955996491817",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116558949759451136"
+          },
+          {
+            "media_key": "3_2116558951940562944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116521884296663086",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "批批 https://t.co/xJ5gUUjGvO https://t.co/j43axM9xBE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116521832584990720"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2116521884296663086",
+        "created_at": "2026-10-31T13:25:14.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:25:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116521884296663086"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TxjhxKcT3f",
+              "end": 37,
+              "expanded_url": "https://x.com/Aloevce/status/2116521884296663086/photo/1",
+              "media_key": "3_2116521832584990720",
+              "start": 14,
+              "url": "https://t.co/TxjhxKcT3f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116521884296663086",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116521832584990720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 241,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "进食批批批批批批批批批披萨 https://t.co/TxjhxKcT3f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2116558955996491817",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17827,
+          "following_count": 1919,
+          "like_count": 55692,
+          "listed_count": 19,
+          "media_count": 7203,
+          "tweet_count": 24967
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125942162286387200"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2125942191768080845",
+    "created_at": "2026-11-26T13:18:11.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T14:18:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125942191768080845"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/B7DjmhABXb",
+          "end": 29,
+          "expanded_url": "https://x.com/Aloevce/status/2125942191768080845/photo/1",
+          "media_key": "3_2125942162286387200",
+          "start": 6,
+          "url": "https://t.co/B7DjmhABXb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125942191768080845",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2125942162286387200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "每日逗小猫 https://t.co/B7DjmhABXb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3264,
+        "media_key": "3_2125942162286387200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDdIgQbIAAAJQN.jpg",
+        "width": 2448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125942162286387200"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2125942191768080845",
+        "created_at": "2026-11-26T13:18:11.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:18:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125942191768080845"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B7DjmhABXb",
+              "end": 29,
+              "expanded_url": "https://x.com/Aloevce/status/2125942191768080845/photo/1",
+              "media_key": "3_2125942162286387200",
+              "start": 6,
+              "url": "https://t.co/B7DjmhABXb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125942191768080845",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125942162286387200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每日逗小猫 https://t.co/B7DjmhABXb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2125942191768080845",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17751,
+          "following_count": 1913,
+          "like_count": 55685,
+          "listed_count": 19,
+          "media_count": 7253,
+          "tweet_count": 25105
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

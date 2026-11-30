@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2110769583045136677",
+    "created_at": "2026-10-15T16:27:39.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:27:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110769583045136677"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HelloLLQuQ/sta…",
+          "end": 42,
+          "expanded_url": "https://twitter.com/HelloLLQuQ/status/2110706049342955887",
+          "start": 19,
+          "url": "https://t.co/NhX7wk60UU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110769583045136677",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110706049342955887",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "对kry和大狗有点审美疲劳了。。。。 https://t.co/NhX7wk60UU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2110706038878150656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUq79ZiaoAAO60r.jpg",
+        "width": 1440
+      },
+      {
+        "height": 960,
+        "media_key": "3_2110706038852980736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUq79ZcakAAyxF-.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2110769583045136677",
+        "created_at": "2026-10-15T16:27:39.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:27:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110769583045136677"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HelloLLQuQ/sta…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/HelloLLQuQ/status/2110706049342955887",
+              "start": 19,
+              "url": "https://t.co/NhX7wk60UU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110769583045136677",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110706049342955887",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对kry和大狗有点审美疲劳了。。。。 https://t.co/NhX7wk60UU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110706038878150656",
+            "3_2110706038852980736"
+          ]
+        },
+        "author_id": "2066164606213795840",
+        "conversation_id": "2110706049342955887",
+        "created_at": "2026-10-15T12:15:11.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T13:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110706049342955887"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1jcOQTevAf",
+              "end": 38,
+              "expanded_url": "https://x.com/HelloLLQuQ/status/2110706049342955887/photo/1",
+              "media_key": "3_2110706038878150656",
+              "start": 15,
+              "url": "https://t.co/1jcOQTevAf"
+            },
+            {
+              "display_url": "pic.x.com/1jcOQTevAf",
+              "end": 38,
+              "expanded_url": "https://x.com/HelloLLQuQ/status/2110706049342955887/photo/1",
+              "media_key": "3_2110706038852980736",
+              "start": 15,
+              "url": "https://t.co/1jcOQTevAf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110706049342955887",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110706038878150656"
+          },
+          {
+            "media_key": "3_2110706038852980736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 717,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家准备孝哪些？我想孝套装了 https://t.co/1jcOQTevAf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2110769583045136677",
+        "name": "不到一百斥不改名",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17848,
+          "following_count": 1915,
+          "like_count": 55666,
+          "listed_count": 21,
+          "media_count": 7157,
+          "tweet_count": 24862
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-14T14:31:05.000Z",
+        "description": "透明画师-我会在这里补档我的画和发一些日常👉小红书指路：https://t.co/0VgJvwf8qZ防止被炸备用机@fdl2000513\n需要回关请私信我（我怕打扰到你）\n向我提问👉 https://t.co/TJeeFih2YN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 58,
+                "username": "fdl2000513"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "xhslink.com/m/73AamQYIbZG/",
+                "end": 51,
+                "expanded_url": "https://xhslink.com/m/73AamQYIbZG/",
+                "start": 28,
+                "url": "https://t.co/0VgJvwf8qZ"
+              },
+              {
+                "display_url": "ngl.link/%E7%BD%91%E7%B…",
+                "end": 116,
+                "expanded_url": "https://ngl.link/%E7%BD%91%E7%BB%9C%E4%BA%BA%E6%9C%BA",
+                "start": 93,
+                "url": "https://t.co/TJeeFih2YN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xhslink.com/m/73AamQYIbZG",
+                "end": 23,
+                "expanded_url": "https://xhslink.com/m/73AamQYIbZG",
+                "start": 0,
+                "url": "https://t.co/2McKGqqrDj"
+              }
+            ]
+          }
+        },
+        "id": "2066164606213795840",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2110721875869585623",
+        "name": "网络人机",
+        "pinned_tweet_id": "2092593900657725654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2066164606213795840/1786723940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083114299472687104/B2x4dY6F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1332,
+          "following_count": 77,
+          "like_count": 323,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 284
+        },
+        "url": "https://t.co/2McKGqqrDj",
+        "username": "HelloLLQuQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

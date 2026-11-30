@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2113945267510931965",
+    "created_at": "2026-10-24T10:46:41.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T11:46:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113945267510931965"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/soukodono/stat…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/soukodono/status/2113694458487415036",
+          "start": 9,
+          "url": "https://t.co/d6L3E4d2Px"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113945267510931965",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113694458487415036",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感觉不如这双好看 https://t.co/d6L3E4d2Px"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2113945267510931965",
+        "created_at": "2026-10-24T10:46:41.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T11:46:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113945267510931965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/soukodono/stat…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/soukodono/status/2113694458487415036",
+              "start": 9,
+              "url": "https://t.co/d6L3E4d2Px"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113945267510931965",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113694458487415036",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉不如这双好看 https://t.co/d6L3E4d2Px"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055740656476135425",
+        "conversation_id": "2113688421537579117",
+        "created_at": "2026-10-23T18:10:04.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T19:10:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113694458487415036"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495662254544789506",
+              "start": 0,
+              "username": "Aloevce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113694458487415036",
+        "in_reply_to_user_id": "1495662254544789506",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113688421537579117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aloevce 不如一步到位买ysk靴子了，那个有逼格"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2113945267510931965",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17833,
+          "following_count": 1912,
+          "like_count": 55703,
+          "listed_count": 20,
+          "media_count": 7179,
+          "tweet_count": 24916
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T20:03:10.000Z",
+        "description": "哇塞",
+        "id": "2055740656476135425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113854646829953181",
+        "name": "そうこ殿☘️@二代目",
+        "pinned_tweet_id": "2066379436686197219",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111868895950950400/MHakj4vl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 8,
+          "like_count": 1070,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 302
+        },
+        "url": "",
+        "username": "soukodono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

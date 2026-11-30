@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124513708038860801"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2124520325438447645",
+    "created_at": "2026-11-22T15:08:11.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:08:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124520325438447645"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/v3gTztHR2l",
+          "end": 25,
+          "expanded_url": "https://x.com/Aloevce/status/2124520325438447645/video/1",
+          "media_key": "13_2124513708038860801",
+          "start": 2,
+          "url": "https://t.co/v3gTztHR2l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124520325438447645",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2124513708038860801"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "？ https://t.co/v3gTztHR2l"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16900,
+        "height": 1280,
+        "media_key": "13_2124513708038860801",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124513708038860801/img/hWPPG4QVHDSArJrb.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124513708038860801/vid/avc1/320x568/MdS2qlxXJza7lpN9.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124513708038860801/vid/avc1/480x852/CpFg4E0pI6TjrdsU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124513708038860801/vid/avc1/720x1280/4iWbiqAfZbp0ncjX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124513708038860801/pl/AnWY3VT0Pa2X-_Cy.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124513708038860801"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2124520325438447645",
+        "created_at": "2026-11-22T15:08:11.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:08:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124520325438447645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v3gTztHR2l",
+              "end": 25,
+              "expanded_url": "https://x.com/Aloevce/status/2124520325438447645/video/1",
+              "media_key": "13_2124513708038860801",
+              "start": 2,
+              "url": "https://t.co/v3gTztHR2l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124520325438447645",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2124513708038860801"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "？ https://t.co/v3gTztHR2l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2124520325438447645",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17767,
+          "following_count": 1916,
+          "like_count": 55684,
+          "listed_count": 19,
+          "media_count": 7247,
+          "tweet_count": 25082
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

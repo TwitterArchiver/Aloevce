@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113688417007726593"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2113688421537579117",
+    "created_at": "2026-10-23T17:46:04.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T18:46:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113688421537579117"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/pMkaJgxPNa",
+          "end": 62,
+          "expanded_url": "https://x.com/Aloevce/status/2113688421537579117/photo/1",
+          "media_key": "3_2113688417007726593",
+          "start": 39,
+          "url": "https://t.co/pMkaJgxPNa"
+        },
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 86,
+          "expanded_url": "https://twitter.com/Aloevce/status/2113665677014016394",
+          "start": 63,
+          "url": "https://t.co/4I5ud6DrUh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113688421537579117",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113688417007726593"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113665677014016394",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "额思来想去买了这双，搞地雷系时候也能穿穿，搞亚文化也能穿穿，搞军lo也能穿穿 https://t.co/pMkaJgxPNa https://t.co/4I5ud6DrUh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1598,
+        "media_key": "3_2113688417007726593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVVUap2acAEl6t3.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1153,
+        "media_key": "3_2113665672387739650",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU_uvibwAIJv3n.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2113665672307937280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVU_uvPaEAAAdMy.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113688417007726593"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2113688421537579117",
+        "created_at": "2026-10-23T17:46:04.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T18:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113688421537579117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pMkaJgxPNa",
+              "end": 62,
+              "expanded_url": "https://x.com/Aloevce/status/2113688421537579117/photo/1",
+              "media_key": "3_2113688417007726593",
+              "start": 39,
+              "url": "https://t.co/pMkaJgxPNa"
+            },
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/Aloevce/status/2113665677014016394",
+              "start": 63,
+              "url": "https://t.co/4I5ud6DrUh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113688421537579117",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113688417007726593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113665677014016394",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "额思来想去买了这双，搞地雷系时候也能穿穿，搞亚文化也能穿穿，搞军lo也能穿穿 https://t.co/pMkaJgxPNa https://t.co/4I5ud6DrUh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113665672387739650",
+            "3_2113665672307937280"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113665677014016394",
+        "created_at": "2026-10-23T16:15:42.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T17:15:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113665677014016394"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kzdg4dXtsD",
+              "end": 42,
+              "expanded_url": "https://x.com/Aloevce/status/2113665677014016394/photo/1",
+              "media_key": "3_2113665672387739650",
+              "start": 19,
+              "url": "https://t.co/kzdg4dXtsD"
+            },
+            {
+              "display_url": "pic.x.com/kzdg4dXtsD",
+              "end": 42,
+              "expanded_url": "https://x.com/Aloevce/status/2113665677014016394/photo/1",
+              "media_key": "3_2113665672307937280",
+              "start": 19,
+              "url": "https://t.co/kzdg4dXtsD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113665677014016394",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113665672387739650"
+          },
+          {
+            "media_key": "3_2113665672307937280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 244,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "家人们，求搭这个裙子的靴子，p2如何 https://t.co/kzdg4dXtsD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2113688421537579117",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17835,
+          "following_count": 1912,
+          "like_count": 55702,
+          "listed_count": 20,
+          "media_count": 7179,
+          "tweet_count": 24915
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

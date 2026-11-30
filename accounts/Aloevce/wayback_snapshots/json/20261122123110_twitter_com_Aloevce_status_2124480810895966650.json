@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2124480810895966650",
+    "created_at": "2026-11-22T12:31:10.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:31:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124480810895966650"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xxuln1/status/…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/xxuln1/status/2124399511057621078",
+          "start": 8,
+          "url": "https://t.co/qfsG3OgqI2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124480810895966650",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124399511057621078",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的脚也能写了 https://t.co/qfsG3OgqI2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2124394964490887168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXtd9vUboAAvHEf.jpg",
+        "width": 553
+      },
+      {
+        "duration_ms": 18622,
+        "height": 1560,
+        "media_key": "13_2124394964520251392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124394964520251392/img/pDqgyoylxrdCKlqC.jpg",
+        "public_metrics": {
+          "view_count": 106232
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124394964520251392/vid/avc1/320x692/pY3_vdBBJekdsj_6.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124394964520251392/vid/avc1/480x1040/9cw7Uae1LHDwnDKF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124394964520251392/vid/avc1/720x1560/LoQb7oyXwazulvLi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124394964520251392/pl/YgIUA-GxyY0V1DuQ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2124480810895966650",
+        "created_at": "2026-11-22T12:31:10.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:31:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124480810895966650"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xxuln1/status/…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/xxuln1/status/2124399511057621078",
+              "start": 8,
+              "url": "https://t.co/qfsG3OgqI2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124480810895966650",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124399511057621078",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的脚也能写了 https://t.co/qfsG3OgqI2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124394964490887168",
+            "13_2124394964520251392"
+          ]
+        },
+        "author_id": "1590359533985021952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124399511057621078",
+        "created_at": "2026-11-22T07:08:07.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:08:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124399511057621078"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LUMHHZLuRX",
+              "end": 50,
+              "expanded_url": "https://x.com/xxuln1/status/2124399511057621078/video/1",
+              "media_key": "3_2124394964490887168",
+              "start": 27,
+              "url": "https://t.co/LUMHHZLuRX"
+            },
+            {
+              "display_url": "pic.x.com/LUMHHZLuRX",
+              "end": 50,
+              "expanded_url": "https://x.com/xxuln1/status/2124399511057621078/video/2",
+              "media_key": "13_2124394964520251392",
+              "start": 27,
+              "url": "https://t.co/LUMHHZLuRX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124399511057621078",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124394964490887168"
+          },
+          {
+            "media_key": "13_2124394964520251392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 193718,
+          "like_count": 140,
+          "quote_count": 7,
+          "reply_count": 85,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "花37.8买的臭脚签名，这是我见过最猎奇的，没有之一 https://t.co/LUMHHZLuRX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2124480810895966650",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17766,
+          "following_count": 1914,
+          "like_count": 55686,
+          "listed_count": 19,
+          "media_count": 7245,
+          "tweet_count": 25079
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-09T15:04:05.000Z",
+        "description": "🎈 热爱AI的一个苦逼程序猿\n📌 聚焦：AI & Vibe coding & Prompt & Agent &自媒体\n🌏 投资：A股\n🌊 持续分享AI趋势，吃瓜现场\n✉️ 合作私信",
+        "id": "1590359533985021952",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2124478603190845548",
+        "name": "撞大运",
+        "pinned_tweet_id": "2124339376436150563",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1590359533985021952/1794040049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113185158404993024/ySVckX9q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5057,
+          "following_count": 4186,
+          "like_count": 8517,
+          "listed_count": 0,
+          "media_count": 302,
+          "tweet_count": 6913
+        },
+        "url": "",
+        "username": "xxuln1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

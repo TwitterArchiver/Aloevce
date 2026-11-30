@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2110486447593812043",
+    "created_at": "2026-10-14T21:42:34.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T22:42:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110486447593812043"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fadai202202/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/fadai202202/status/2110254694849540413",
+          "start": 10,
+          "url": "https://t.co/p1cBTz2w5Q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110486447593812043",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110254694849540413",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我犯精神病时就这样 https://t.co/p1cBTz2w5Q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110254685219389440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkhdKIbAAAbt2n.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2110486447593812043",
+        "created_at": "2026-10-14T21:42:34.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T22:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110486447593812043"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fadai202202/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/fadai202202/status/2110254694849540413",
+              "start": 10,
+              "url": "https://t.co/p1cBTz2w5Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110486447593812043",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110254694849540413",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我犯精神病时就这样 https://t.co/p1cBTz2w5Q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110254685219389440"
+          ]
+        },
+        "author_id": "1581937806435573760",
+        "conversation_id": "2110254694849540413",
+        "created_at": "2026-10-14T06:21:40.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:21:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110254694849540413"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2XpNdFKDiT",
+              "end": 36,
+              "expanded_url": "https://x.com/fadai202202/status/2110254694849540413/photo/1",
+              "media_key": "3_2110254685219389440",
+              "start": 13,
+              "url": "https://t.co/2XpNdFKDiT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110254694849540413",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110254685219389440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 256725,
+          "like_count": 1443,
+          "quote_count": 46,
+          "reply_count": 335,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "我🚪哥朋友圈这样我好害怕 https://t.co/2XpNdFKDiT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2110486447593812043",
+        "name": "不到一百斥不改名",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17847,
+          "following_count": 1913,
+          "like_count": 55654,
+          "listed_count": 21,
+          "media_count": 7154,
+          "tweet_count": 24857
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-17T09:19:10.000Z",
+        "description": "你每次爱我的时候我开心的不行不要不要的",
+        "id": "1581937806435573760",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2110424112586002741",
+        "name": "呆呆",
+        "pinned_tweet_id": "2048380133195780542",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1581937806435573760/1790621207",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104643700307742720/t467Y53g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33774,
+          "following_count": 1,
+          "like_count": 1944,
+          "listed_count": 29,
+          "media_count": 670,
+          "tweet_count": 3358
+        },
+        "url": "",
+        "username": "fadai202202",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

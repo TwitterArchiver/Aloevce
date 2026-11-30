@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2121623619696721970",
+    "created_at": "2026-11-14T15:17:43.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T16:17:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121623619696721970"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Qaq1195691Qaq/…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/Qaq1195691Qaq/status/2121611227935932488",
+          "start": 23,
+          "url": "https://t.co/7EvqgALjux"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121623619696721970",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121611227935932488",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谢谢宝宝呀好详细的推荐！！！下单中。。。。。 https://t.co/7EvqgALjux"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1833,
+        "media_key": "3_2121611215248261120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXF6KNRbgAAcrfY.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2121623619696721970",
+        "created_at": "2026-11-14T15:17:43.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:17:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121623619696721970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Qaq1195691Qaq/…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/Qaq1195691Qaq/status/2121611227935932488",
+              "start": 23,
+              "url": "https://t.co/7EvqgALjux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121623619696721970",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121611227935932488",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谢谢宝宝呀好详细的推荐！！！下单中。。。。。 https://t.co/7EvqgALjux"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121611215248261120"
+          ]
+        },
+        "author_id": "1933188391677358080",
+        "conversation_id": "2120842771183657456",
+        "created_at": "2026-11-14T14:28:29.000Z",
+        "display_text_range": [
+          9,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:28:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121611227935932488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495662254544789506",
+              "start": 0,
+              "username": "Aloevce"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YJzts4vh3F",
+              "end": 156,
+              "expanded_url": "https://x.com/Qaq1195691Qaq/status/2121611227935932488/photo/1",
+              "media_key": "3_2121611215248261120",
+              "start": 133,
+              "url": "https://t.co/YJzts4vh3F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121611227935932488",
+        "in_reply_to_user_id": "1495662254544789506",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121611215248261120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120842771183657456",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aloevce 便宜的推荐俄罗斯的爱莲巧还有胜利牌巧克力（我最近买了） 健达夹心牛奶巧克力  （这个我也超爱吃）还有瑞特滋和妙卡 （这个我喜欢气泡巧克力）和瑞士莲 ，明治的也有很多款 钢琴巧克力 巧克力豆 排块巧克力什么的，我也没吃过什么很贵的只能推荐这些了tt https://t.co/YJzts4vh3F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2121623619696721970",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17789,
+          "following_count": 1912,
+          "like_count": 55678,
+          "listed_count": 19,
+          "media_count": 7228,
+          "tweet_count": 25031
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-12T15:43:35.000Z",
+        "description": "",
+        "id": "1933188391677358080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121611227935932488",
+        "name": "莴是笋笋",
+        "pinned_tweet_id": "2097657939138101719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1933188391677358080/1779274169",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1933196593399812107/JT-T55ZQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5681,
+          "following_count": 20,
+          "like_count": 101,
+          "listed_count": 14,
+          "media_count": 77,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "Qaq1195691Qaq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

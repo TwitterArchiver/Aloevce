@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126440626837409792",
+        "3_2126440640200540160",
+        "3_2126440649914474496"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126440661436285289",
+    "created_at": "2026-11-27T22:18:55.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T23:18:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126440661436285289"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/n3YT05lk5Q",
+          "end": 35,
+          "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/1",
+          "media_key": "3_2126440626837409792",
+          "start": 12,
+          "url": "https://t.co/n3YT05lk5Q"
+        },
+        {
+          "display_url": "pic.x.com/n3YT05lk5Q",
+          "end": 35,
+          "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/2",
+          "media_key": "3_2126440640200540160",
+          "start": 12,
+          "url": "https://t.co/n3YT05lk5Q"
+        },
+        {
+          "display_url": "pic.x.com/n3YT05lk5Q",
+          "end": 35,
+          "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/3",
+          "media_key": "3_2126440649914474496",
+          "start": 12,
+          "url": "https://t.co/n3YT05lk5Q"
+        },
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/Aloevce/status/2123743250158944628",
+          "start": 36,
+          "url": "https://t.co/jeolb2gndG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126440661436285289",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126440626837409792"
+      },
+      {
+        "media_key": "3_2126440640200540160"
+      },
+      {
+        "media_key": "3_2126440649914474496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123743250158944628",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "想买的裙子又又吻了上来 https://t.co/n3YT05lk5Q https://t.co/jeolb2gndG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2412,
+        "media_key": "3_2126440626837409792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKie9aaUAAOUP0.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2126440640200540160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKifvMbgAAG_gK.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2126440649914474496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKigTYaYAAgDyi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2123743227350319104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkNNpRbgAAUXvW.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2412,
+        "media_key": "3_2123743240457445376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkNOaGaYAAu54D.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126440626837409792",
+            "3_2126440640200540160",
+            "3_2126440649914474496"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126440661436285289",
+        "created_at": "2026-11-27T22:18:55.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:18:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126440661436285289"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n3YT05lk5Q",
+              "end": 35,
+              "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/1",
+              "media_key": "3_2126440626837409792",
+              "start": 12,
+              "url": "https://t.co/n3YT05lk5Q"
+            },
+            {
+              "display_url": "pic.x.com/n3YT05lk5Q",
+              "end": 35,
+              "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/2",
+              "media_key": "3_2126440640200540160",
+              "start": 12,
+              "url": "https://t.co/n3YT05lk5Q"
+            },
+            {
+              "display_url": "pic.x.com/n3YT05lk5Q",
+              "end": 35,
+              "expanded_url": "https://x.com/Aloevce/status/2126440661436285289/photo/3",
+              "media_key": "3_2126440649914474496",
+              "start": 12,
+              "url": "https://t.co/n3YT05lk5Q"
+            },
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/Aloevce/status/2123743250158944628",
+              "start": 36,
+              "url": "https://t.co/jeolb2gndG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126440661436285289",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126440626837409792"
+          },
+          {
+            "media_key": "3_2126440640200540160"
+          },
+          {
+            "media_key": "3_2126440649914474496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123743250158944628",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想买的裙子又又吻了上来 https://t.co/n3YT05lk5Q https://t.co/jeolb2gndG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123743227350319104",
+            "3_2123743240457445376"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2123743250158944628",
+        "created_at": "2026-11-20T11:40:22.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:40:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123743250158944628"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wJQWO0obBw",
+              "end": 40,
+              "expanded_url": "https://x.com/Aloevce/status/2123743250158944628/photo/1",
+              "media_key": "3_2123743227350319104",
+              "start": 17,
+              "url": "https://t.co/wJQWO0obBw"
+            },
+            {
+              "display_url": "pic.x.com/wJQWO0obBw",
+              "end": 40,
+              "expanded_url": "https://x.com/Aloevce/status/2123743250158944628/photo/2",
+              "media_key": "3_2123743240457445376",
+              "start": 17,
+              "url": "https://t.co/wJQWO0obBw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123743250158944628",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123743227350319104"
+          },
+          {
+            "media_key": "3_2123743240457445376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 921,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想买的新裙子又吻了上来。。。。。 https://t.co/wJQWO0obBw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2126440661436285289",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17747,
+          "following_count": 1914,
+          "like_count": 55692,
+          "listed_count": 19,
+          "media_count": 7261,
+          "tweet_count": 25121
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

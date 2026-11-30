@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121890114414731264"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2121890119280144407",
+    "created_at": "2026-11-15T08:56:41.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T09:56:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121890119280144407"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/inQx5zvCQh",
+          "end": 44,
+          "expanded_url": "https://x.com/Aloevce/status/2121890119280144407/photo/1",
+          "media_key": "3_2121890114414731264",
+          "start": 21,
+          "url": "https://t.co/inQx5zvCQh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121890119280144407",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121890114414731264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "没喝明白 小料像黏痰一样粘在杯底吸不上来 https://t.co/inQx5zvCQh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121890114414731264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJ30RoaYAA4qOw.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121890114414731264"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2121890119280144407",
+        "created_at": "2026-11-15T08:56:41.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T09:56:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121890119280144407"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/inQx5zvCQh",
+              "end": 44,
+              "expanded_url": "https://x.com/Aloevce/status/2121890119280144407/photo/1",
+              "media_key": "3_2121890114414731264",
+              "start": 21,
+              "url": "https://t.co/inQx5zvCQh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121890119280144407",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121890114414731264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "没喝明白 小料像黏痰一样粘在杯底吸不上来 https://t.co/inQx5zvCQh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2121890119280144407",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17783,
+          "following_count": 1911,
+          "like_count": 55687,
+          "listed_count": 19,
+          "media_count": 7232,
+          "tweet_count": 25040
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

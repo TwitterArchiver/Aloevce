@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118938914694012928"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2118938918217269557",
+    "created_at": "2026-11-07T05:29:40.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T06:29:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118938918217269557"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/yBSo9hzIIj",
+          "end": 29,
+          "expanded_url": "https://x.com/Aloevce/status/2118938918217269557/photo/1",
+          "media_key": "3_2118938914694012928",
+          "start": 6,
+          "url": "https://t.co/yBSo9hzIIj"
+        },
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/Aloevce/status/2118231413275460040",
+          "start": 30,
+          "url": "https://t.co/x4F04fJ4ZL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118938918217269557",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118938914694012928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118231413275460040",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "饮用蟑螂水 https://t.co/yBSo9hzIIj https://t.co/x4F04fJ4ZL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118938914694012928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWf7t18WoAA4IRz.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118938914694012928"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2118938918217269557",
+        "created_at": "2026-11-07T05:29:40.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T06:29:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118938918217269557"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yBSo9hzIIj",
+              "end": 29,
+              "expanded_url": "https://x.com/Aloevce/status/2118938918217269557/photo/1",
+              "media_key": "3_2118938914694012928",
+              "start": 6,
+              "url": "https://t.co/yBSo9hzIIj"
+            },
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/Aloevce/status/2118231413275460040",
+              "start": 30,
+              "url": "https://t.co/x4F04fJ4ZL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118938918217269557",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118938914694012928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118231413275460040",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "饮用蟑螂水 https://t.co/yBSo9hzIIj https://t.co/x4F04fJ4ZL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2118231413275460040",
+        "created_at": "2026-11-05T06:38:18.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T07:38:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118231413275460040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/Aloevce/status/2113019643212562703",
+              "start": 26,
+              "url": "https://t.co/uexoG6oYl5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118231413275460040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 628,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113019643212562703",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "痊愈了然后又新长了一个，已经很久没有口交了。（？） https://t.co/uexoG6oYl5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2118938918217269557",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17812,
+          "following_count": 1921,
+          "like_count": 55689,
+          "listed_count": 19,
+          "media_count": 7212,
+          "tweet_count": 24995
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

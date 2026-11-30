@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2122890452039074017",
+    "created_at": "2026-11-18T03:11:39.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:11:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122890452039074017"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/soukodono/stat…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/soukodono/status/2122876143607124354",
+          "start": 9,
+          "url": "https://t.co/a4HrrdQ4HO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122890452039074017",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122876143607124354",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我操我要吃咖喱😻 https://t.co/a4HrrdQ4HO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22298,
+        "height": 1920,
+        "media_key": "13_2122875691515695104",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122875691515695104/img/k3qS9Bw0UDWLLI0-.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122875691515695104/vid/avc1/1080x1920/iQWNHxDm0xBd7DCg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122875691515695104/pl/SaCFbnpmUsFubGl3.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122875691515695104/vid/avc1/320x568/KSfz_y1GRGy4ghG3.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122875691515695104/vid/avc1/480x852/bNpcfZ4l2UTvdqFd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122875691515695104/vid/avc1/720x1280/XlUOc7iFqnG1182v.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2122890452039074017",
+        "created_at": "2026-11-18T03:11:39.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:11:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122890452039074017"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/soukodono/stat…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/soukodono/status/2122876143607124354",
+              "start": 9,
+              "url": "https://t.co/a4HrrdQ4HO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122890452039074017",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122876143607124354",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我操我要吃咖喱😻 https://t.co/a4HrrdQ4HO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122875691515695104"
+          ]
+        },
+        "author_id": "2055740656476135425",
+        "conversation_id": "2122876143607124354",
+        "created_at": "2026-11-18T02:14:48.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:14:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122876143607124354"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495662254544789506",
+              "start": 0,
+              "username": "Aloevce"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UoNY3ItoU2",
+              "end": 41,
+              "expanded_url": "https://x.com/soukodono/status/2122876143607124354/video/1",
+              "media_key": "13_2122875691515695104",
+              "start": 18,
+              "url": "https://t.co/UoNY3ItoU2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122876143607124354",
+        "in_reply_to_user_id": "1495662254544789506",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122875691515695104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@Aloevce 今日有没有推荐菜 https://t.co/UoNY3ItoU2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2122890452039074017",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17774,
+          "following_count": 1916,
+          "like_count": 55686,
+          "listed_count": 19,
+          "media_count": 7238,
+          "tweet_count": 25063
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T20:03:10.000Z",
+        "description": "👍",
+        "id": "2055740656476135425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122880854053826826",
+        "name": "そうこ殿☘️@二代目",
+        "pinned_tweet_id": "2121018325803454776",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116871337184784384/_DFJJkkq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 20,
+          "like_count": 2302,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 506
+        },
+        "url": "",
+        "username": "soukodono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

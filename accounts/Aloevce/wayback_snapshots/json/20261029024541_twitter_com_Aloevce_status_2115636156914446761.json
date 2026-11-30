@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2115636156914446761",
+    "created_at": "2026-10-29T02:45:41.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T03:45:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115636156914446761"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yaya520money/s…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/yaya520money/status/2115433471132794931",
+          "start": 9,
+          "url": "https://t.co/NYqyJQEm0H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115636156914446761",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115433471132794931",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我去看起来好好吃 https://t.co/NYqyJQEm0H"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115433454305202176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuHhMXW0AA1Yin.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115433454284201985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuHhMSWYAEkBBc.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2115636156914446761",
+        "created_at": "2026-10-29T02:45:41.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T03:45:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115636156914446761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yaya520money/s…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/yaya520money/status/2115433471132794931",
+              "start": 9,
+              "url": "https://t.co/NYqyJQEm0H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115636156914446761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115433471132794931",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我去看起来好好吃 https://t.co/NYqyJQEm0H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115433454305202176",
+            "3_2115433454284201985"
+          ]
+        },
+        "author_id": "1991119963156090880",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115433471132794931",
+        "created_at": "2026-10-28T13:20:17.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115433471132794931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2rEjzo6Lbt",
+              "end": 102,
+              "expanded_url": "https://x.com/yaya520money/status/2115433471132794931/photo/1",
+              "media_key": "3_2115433454305202176",
+              "start": 79,
+              "url": "https://t.co/2rEjzo6Lbt"
+            },
+            {
+              "display_url": "pic.x.com/2rEjzo6Lbt",
+              "end": 102,
+              "expanded_url": "https://x.com/yaya520money/status/2115433471132794931/photo/1",
+              "media_key": "3_2115433454284201985",
+              "start": 79,
+              "url": "https://t.co/2rEjzo6Lbt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115433471132794931",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115433454305202176"
+          },
+          {
+            "media_key": "3_2115433454284201985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 19197,
+          "like_count": 151,
+          "quote_count": 0,
+          "reply_count": 63,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "一到冬天对蜡瓶糖的瘾就又上来了。。\n想买…想吃…光看这酱就知道肯定难吃不了…这家是我吃过最便宜品质还很好的了…我从24年吃到快27年…\n好想吃…纠结。。。。 https://t.co/2rEjzo6Lbt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2115636156914446761",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17827,
+          "following_count": 1919,
+          "like_count": 55681,
+          "listed_count": 19,
+          "media_count": 7193,
+          "tweet_count": 24945
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-19T12:22:56.000Z",
+        "description": "小号我爱发啥就发啥",
+        "id": "1991119963156090880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115625297118703930",
+        "name": "不知名小号",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991119963156090880/1763555171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991120561511211008/dGM2KyWU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1120,
+          "following_count": 9,
+          "like_count": 53,
+          "listed_count": 4,
+          "media_count": 88,
+          "tweet_count": 522
+        },
+        "url": "",
+        "username": "yaya520money",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

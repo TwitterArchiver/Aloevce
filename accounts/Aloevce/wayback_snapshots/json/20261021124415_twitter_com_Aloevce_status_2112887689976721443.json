@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112887685824307200"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2112887689976721443",
+    "created_at": "2026-10-21T12:44:15.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T13:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112887689976721443"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BWtEfll55l",
+          "end": 63,
+          "expanded_url": "https://x.com/Aloevce/status/2112887689976721443/photo/1",
+          "media_key": "3_2112887685824307200",
+          "start": 40,
+          "url": "https://t.co/BWtEfll55l"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112887689976721443",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112887685824307200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我买了这个衣服 额今天突然被种草了a02的衣服。。。从小就很喜欢但是从未购买过 https://t.co/BWtEfll55l"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112887685824307200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJ8J9va4AAa9lf.jpg",
+        "width": 917
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112887685824307200"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2112887689976721443",
+        "created_at": "2026-10-21T12:44:15.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112887689976721443"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BWtEfll55l",
+              "end": 63,
+              "expanded_url": "https://x.com/Aloevce/status/2112887689976721443/photo/1",
+              "media_key": "3_2112887685824307200",
+              "start": 40,
+              "url": "https://t.co/BWtEfll55l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112887689976721443",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112887685824307200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我买了这个衣服 额今天突然被种草了a02的衣服。。。从小就很喜欢但是从未购买过 https://t.co/BWtEfll55l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2112887689976721443",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17839,
+          "following_count": 1913,
+          "like_count": 55700,
+          "listed_count": 20,
+          "media_count": 7175,
+          "tweet_count": 24905
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

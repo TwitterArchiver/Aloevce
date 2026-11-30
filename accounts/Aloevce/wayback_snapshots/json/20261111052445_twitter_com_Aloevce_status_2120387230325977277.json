@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2120387230325977277",
+    "created_at": "2026-11-11T05:24:45.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T06:24:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120387230325977277"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/soukodono/stat…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/soukodono/status/2120233410728022453",
+          "start": 4,
+          "url": "https://t.co/hyUmfsNCyw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120387230325977277",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120233410728022453",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "左边的 https://t.co/hyUmfsNCyw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1706,
+        "media_key": "3_2120233397260001280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyVCpSaIAAWN5c.jpg",
+        "width": 1280
+      },
+      {
+        "height": 600,
+        "media_key": "3_2120233397285249024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyVCpYbYAAXzGQ.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2120387230325977277",
+        "created_at": "2026-11-11T05:24:45.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:24:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120387230325977277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/soukodono/stat…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/soukodono/status/2120233410728022453",
+              "start": 4,
+              "url": "https://t.co/hyUmfsNCyw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120387230325977277",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120233410728022453",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "左边的 https://t.co/hyUmfsNCyw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120233397260001280",
+            "3_2120233397285249024"
+          ]
+        },
+        "author_id": "2055740656476135425",
+        "conversation_id": "2120233410728022453",
+        "created_at": "2026-11-10T19:13:31.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:13:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120233410728022453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BcMRZFkeXp",
+              "end": 32,
+              "expanded_url": "https://x.com/soukodono/status/2120233410728022453/photo/1",
+              "media_key": "3_2120233397260001280",
+              "start": 9,
+              "url": "https://t.co/BcMRZFkeXp"
+            },
+            {
+              "display_url": "pic.x.com/BcMRZFkeXp",
+              "end": 32,
+              "expanded_url": "https://x.com/soukodono/status/2120233410728022453/photo/1",
+              "media_key": "3_2120233397285249024",
+              "start": 9,
+              "url": "https://t.co/BcMRZFkeXp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120233410728022453",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120233397260001280"
+          },
+          {
+            "media_key": "3_2120233397285249024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买哪个颜色好纠结 https://t.co/BcMRZFkeXp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2120387230325977277",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17802,
+          "following_count": 1913,
+          "like_count": 55670,
+          "listed_count": 19,
+          "media_count": 7216,
+          "tweet_count": 25004
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T20:03:10.000Z",
+        "description": "👍",
+        "id": "2055740656476135425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120373394483097977",
+        "name": "そうこ殿☘️@二代目",
+        "pinned_tweet_id": "2066379436686197219",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116871337184784384/_DFJJkkq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 18,
+          "like_count": 1872,
+          "listed_count": 0,
+          "media_count": 55,
+          "tweet_count": 422
+        },
+        "url": "",
+        "username": "soukodono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

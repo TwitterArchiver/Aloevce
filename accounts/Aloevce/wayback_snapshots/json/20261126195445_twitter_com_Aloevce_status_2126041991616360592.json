@@ -1,0 +1,430 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169343916274937856",
+          "name": "Marugame Seimen"
+        }
+      }
+    ],
+    "conversation_id": "2126041991616360592",
+    "created_at": "2026-11-26T19:54:45.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T20:54:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126041991616360592"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/daVinci0108/st…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/daVinci0108/status/2125451030888694090",
+          "start": 4,
+          "url": "https://t.co/15EavbFUNL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126041991616360592",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125451030888694090",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好想吃 https://t.co/15EavbFUNL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 50676,
+        "height": 720,
+        "media_key": "13_2004073950620667905",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2004073950620667905/img/sFHgFSvyXGEFvwXl.jpg",
+        "public_metrics": {
+          "view_count": 11123591
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2004073950620667905/vid/avc1/480x270/HYxUuWypZGpxJhps.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2004073950620667905/vid/avc1/640x360/-AYcXHV-y8VlECQO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2004073950620667905/vid/avc1/1280x720/LkBfmq3Pm7j66gaF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2004073950620667905/pl/sgcL9WnxM-4yknOY.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169343916274937856",
+              "name": "Marugame Seimen"
+            }
+          }
+        ],
+        "conversation_id": "2126041991616360592",
+        "created_at": "2026-11-26T19:54:45.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:54:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126041991616360592"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/daVinci0108/st…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/daVinci0108/status/2125451030888694090",
+              "start": 4,
+              "url": "https://t.co/15EavbFUNL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126041991616360592",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125451030888694090",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想吃 https://t.co/15EavbFUNL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2004073950620667905"
+          ],
+          "media_source_tweet_id": [
+            "2004074056212271197"
+          ]
+        },
+        "author_id": "1954554578764169216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169343916274937856",
+              "name": "Marugame Seimen"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Coffee",
+              "id": "850442647088971776",
+              "name": "Coffee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cereal",
+              "id": "825059408589660161",
+              "name": "Cereals"
+            }
+          }
+        ],
+        "conversation_id": "2125451030888694090",
+        "created_at": "2026-11-25T04:46:29.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:46:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125451030888694090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UHblTpGT3e",
+              "end": 188,
+              "expanded_url": "https://x.com/meshitomo_ranko/status/2004074056212271197/video/1?a=1jCxSEfdVFvEaj87yfg&s=46",
+              "media_key": "13_2004073950620667905",
+              "start": 165,
+              "url": "https://t.co/UHblTpGT3e"
+            },
+            {
+              "display_url": "x.com/davinci0108/st…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/davinci0108/status/2125222557179900387",
+              "start": 144,
+              "url": "https://t.co/1WtywozNNT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125451030888694090",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2004073950620667905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 154,
+                "start": 145,
+                "tag": "飯友らん子ちゃん"
+              },
+              {
+                "end": 163,
+                "start": 155,
+                "tag": "ビジネスクラス"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/meshitomo_rank…",
+                "end": 188,
+                "expanded_url": "https://x.com/meshitomo_ranko/status/2004074056212271197/video/1?a=1jCxSEfdVFvEaj87yfg&s=46",
+                "start": 165,
+                "url": "https://t.co/UHblTpGT3e"
+              }
+            ]
+          },
+          "text": "もうこれわざとやってない？\n\nビジネスクラスドカ食いインフルエンサーの丸亀製麺でのvlog\n\n麺を食う時頭上下に振ったり口から麺を垂らしたり…\n\n子供でももっと行儀良く食えるぞ？\n\n麺もすするなとは言わないけど咀嚼音も含めてわざわざマイクで音拾って全世界に配信して、一体何がしたいのか…\n\n#飯友らん子ちゃん　#ビジネスクラス  https://t.co/UHblTpGT3e"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 525,
+          "impression_count": 3220929,
+          "like_count": 1943,
+          "quote_count": 260,
+          "reply_count": 187,
+          "retweet_count": 142
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125222557179900387",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "もうこれわざとやってない？\n\nビジネスクラスドカ食いインフルエンサーの丸亀製麺でのvlog\n\n麺を食う時頭上下に振ったり口から麺を垂らしたり…\n\n子供でももっと行儀良く食えるぞ？\n\n麺もすするなとは言わないけど咀嚼音も含めてわざわざマイクで音拾って全世界に配信して、一体何がしたいのか… https://t.co/1WtywozNNT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2126041991616360592",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17749,
+          "following_count": 1913,
+          "like_count": 55684,
+          "listed_count": 19,
+          "media_count": 7254,
+          "tweet_count": 25107
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T14:45:15.000Z",
+        "description": "『普通』が苦手なASD+ADHD持ち。\n時事ネタ・エンタメ色々と\nフォロー・リプライお気軽に🥱",
+        "id": "1954554578764169216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125963801275285658",
+        "name": "だびんち",
+        "pinned_tweet_id": "2125892658577145893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954554578764169216/1781360233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065799454620631040/S0UnXLro_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12354,
+          "following_count": 1816,
+          "like_count": 1417,
+          "listed_count": 30,
+          "media_count": 1184,
+          "tweet_count": 4636
+        },
+        "url": "",
+        "username": "daVinci0108",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112058059107487744"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "conversation_id": "2112058063318561181",
+    "created_at": "2026-10-19T05:47:37.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:47:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112058063318561181"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/N4NypV3CZ2",
+          "end": 120,
+          "expanded_url": "https://x.com/Aloevce/status/2112058063318561181/photo/1",
+          "media_key": "3_2112058059107487744",
+          "start": 97,
+          "url": "https://t.co/N4NypV3CZ2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112058063318561181",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112058059107487744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "额前两天整理了一下终于能下脚了，（只给对象哥一个筐让他装自己的衣服 家里还需要整理的这只是冰山一角，额还要整理厨房啊啊啊啊啊，好想买一些做印度菜的香料但是怕买了不常做，例如甜面酱，在冰箱吃灰中 https://t.co/N4NypV3CZ2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2112058059107487744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-JnVYaUAA9aTu.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112058059107487744"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "conversation_id": "2112058063318561181",
+        "created_at": "2026-10-19T05:47:37.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:47:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112058063318561181"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N4NypV3CZ2",
+              "end": 120,
+              "expanded_url": "https://x.com/Aloevce/status/2112058063318561181/photo/1",
+              "media_key": "3_2112058059107487744",
+              "start": 97,
+              "url": "https://t.co/N4NypV3CZ2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112058063318561181",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112058059107487744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "额前两天整理了一下终于能下脚了，（只给对象哥一个筐让他装自己的衣服 家里还需要整理的这只是冰山一角，额还要整理厨房啊啊啊啊啊，好想买一些做印度菜的香料但是怕买了不常做，例如甜面酱，在冰箱吃灰中 https://t.co/N4NypV3CZ2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2112058063318561181",
+        "name": "不到一百斥不改名",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17848,
+          "following_count": 1915,
+          "like_count": 55685,
+          "listed_count": 21,
+          "media_count": 7169,
+          "tweet_count": 24887
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

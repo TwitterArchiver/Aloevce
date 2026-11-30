@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111217909792129024"
+      ]
+    },
+    "author_id": "1495662254544789506",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2111217913701261530",
+    "created_at": "2026-10-16T22:09:09.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T23:09:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111217913701261530"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gYdDKQYcl6",
+          "end": 34,
+          "expanded_url": "https://x.com/Aloevce/status/2111217913701261530/photo/1",
+          "media_key": "3_2111217909792129024",
+          "start": 11,
+          "url": "https://t.co/gYdDKQYcl6"
+        },
+        {
+          "display_url": "x.com/Aloevce/status…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/Aloevce/status/2111147897484173446",
+          "start": 35,
+          "url": "https://t.co/tJiYFsvt02"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111217913701261530",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111217909792129024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111147897484173446",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "与我的昵称背道而驰↑ https://t.co/gYdDKQYcl6 https://t.co/tJiYFsvt02"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111217909792129024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUyNgNSaQAAJlHv.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111217909792129024"
+          ]
+        },
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111217913701261530",
+        "created_at": "2026-10-16T22:09:09.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T23:09:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111217913701261530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gYdDKQYcl6",
+              "end": 34,
+              "expanded_url": "https://x.com/Aloevce/status/2111217913701261530/photo/1",
+              "media_key": "3_2111217909792129024",
+              "start": 11,
+              "url": "https://t.co/gYdDKQYcl6"
+            },
+            {
+              "display_url": "x.com/Aloevce/status…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/Aloevce/status/2111147897484173446",
+              "start": 35,
+              "url": "https://t.co/tJiYFsvt02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111217913701261530",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111217909792129024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111147897484173446",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "与我的昵称背道而驰↑ https://t.co/gYdDKQYcl6 https://t.co/tJiYFsvt02"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2111147897484173446",
+        "created_at": "2026-10-16T17:30:56.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:30:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111147897484173446"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111147897484173446",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 326,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有焖子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2111217913701261530",
+        "name": "不到一百斥不改名",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17853,
+          "following_count": 1915,
+          "like_count": 55670,
+          "listed_count": 21,
+          "media_count": 7165,
+          "tweet_count": 24876
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089731543006613504",
+          "name": "test (us,en)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089732538029793280",
+          "name": "test (other,en)"
+        }
+      }
+    ],
+    "conversation_id": "2121047470407033112",
+    "created_at": "2026-11-13T01:08:18.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:08:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121047470407033112"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/daniicomunica/…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/daniicomunica/status/2120892877295222830",
+          "start": 7,
+          "url": "https://t.co/yHc2c872Xr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121047470407033112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120892877295222830",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我靠我不要啊 https://t.co/yHc2c872Xr"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2121047470407033112",
+        "created_at": "2026-11-13T01:08:18.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:08:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121047470407033112"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/daniicomunica/…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/daniicomunica/status/2120892877295222830",
+              "start": 7,
+              "url": "https://t.co/yHc2c872Xr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121047470407033112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120892877295222830",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我靠我不要啊 https://t.co/yHc2c872Xr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1002607051485347840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2120892877295222830",
+        "created_at": "2026-11-12T14:54:00.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120892877295222830"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120892877295222830",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {},
+          "text": "La diferencia entre QUEDARTE EMBARAZADA CON 25 AÑOS y QUEDARTE EMBARAZADA CON 35 AÑOS:\n\n🔴 CON 25 AÑOS\n\n-Te haces un test de embarazo.\n-Sale positivo.\n-Se lo cuentas a tu pareja.\n-Tu madre llora de felicidad.\n-Tus amigas organizan una fiesta para celebrarlo.\n-Tu abuela empieza a tejer ropa para el bebé.\n-Compras unos zapatitos diminutos.\n-Todo el mundo te dice que estás en la edad perfecta.\n\n🔵 CON 35 AÑOS ↓"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1407,
+          "impression_count": 5472087,
+          "like_count": 2676,
+          "quote_count": 47,
+          "reply_count": 125,
+          "retweet_count": 173
+        },
+        "reply_settings": "everyone",
+        "text": "La diferencia entre QUEDARTE EMBARAZADA CON 25 AÑOS y QUEDARTE EMBARAZADA CON 35 AÑOS:\n\n🔴 CON 25 AÑOS\n\n-Te haces un test de embarazo.\n-Sale positivo.\n-Se lo cuentas a tu pareja.\n-Tu madre llora de felicidad.\n-Tus amigas organizan una fiesta para celebrarlo.\n-Tu abuela empieza a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2121047470407033112",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17790,
+          "following_count": 1912,
+          "like_count": 55671,
+          "listed_count": 19,
+          "media_count": 7223,
+          "tweet_count": 25019
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-01T17:45:23.000Z",
+        "description": "15 años trabajando para otros. Un día entendí que la vida se trata de algo más que cumplir horario de oficina. Comparto historias de vida. Dios primero siempre.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "soydaniperez.com",
+                "end": 23,
+                "expanded_url": "http://soydaniperez.com",
+                "start": 0,
+                "url": "https://t.co/WjvbInhWXG"
+              }
+            ]
+          }
+        },
+        "id": "1002607051485347840",
+        "is_identity_verified": true,
+        "location": "Solo para valientes →",
+        "most_recent_tweet_id": "2121045382889132052",
+        "name": "Daniicomunica",
+        "pinned_tweet_id": "2119769895617413156",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1002607051485347840/1788988873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073081603803267072/xO3ddnei_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1400,
+          "following_count": 738,
+          "like_count": 5795,
+          "listed_count": 5,
+          "media_count": 58,
+          "tweet_count": 8878
+        },
+        "url": "https://t.co/WjvbInhWXG",
+        "username": "daniicomunica",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1495662254544789506",
+    "conversation_id": "2114319357845058020",
+    "created_at": "2026-10-25T11:33:11.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:33:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114319357845058020"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/soukodono/stat…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/soukodono/status/2114207252051796173",
+          "start": 17,
+          "url": "https://t.co/y4P5JIFqqN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114319357845058020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114207252051796173",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我有点不敢打深了🙀害怕变成高原红 https://t.co/y4P5JIFqqN"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1495662254544789506",
+        "conversation_id": "2114319357845058020",
+        "created_at": "2026-10-25T11:33:11.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:33:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114319357845058020"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/soukodono/stat…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/soukodono/status/2114207252051796173",
+              "start": 17,
+              "url": "https://t.co/y4P5JIFqqN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114319357845058020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114207252051796173",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我有点不敢打深了🙀害怕变成高原红 https://t.co/y4P5JIFqqN"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2055740656476135425",
+        "conversation_id": "2114068411231961318",
+        "created_at": "2026-10-25T04:07:43.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:07:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114207252051796173"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1495662254544789506",
+              "start": 0,
+              "username": "Aloevce"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114207252051796173",
+        "in_reply_to_user_id": "1495662254544789506",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114068411231961318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aloevce 腮红的颜色都太淡了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-21T07:30:52.000Z",
+        "description": "呆呆兽从小就很可爱",
+        "id": "1495662254544789506",
+        "is_identity_verified": false,
+        "location": "闪焰王牌official",
+        "most_recent_tweet_id": "2114319357845058020",
+        "name": "花呗我恨你",
+        "pinned_tweet_id": "2097375351215411589",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1495662254544789506/1783790926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092940267351429120/saToKITV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17838,
+          "following_count": 1912,
+          "like_count": 55699,
+          "listed_count": 20,
+          "media_count": 7182,
+          "tweet_count": 24925
+        },
+        "url": "",
+        "username": "Aloevce",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-16T20:03:10.000Z",
+        "description": "哇塞",
+        "id": "2055740656476135425",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114275319939211692",
+        "name": "そうこ殿☘️@二代目",
+        "pinned_tweet_id": "2066379436686197219",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111868895950950400/MHakj4vl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 9,
+          "like_count": 1120,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "soukodono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
